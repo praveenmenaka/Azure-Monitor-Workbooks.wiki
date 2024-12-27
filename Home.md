@@ -19,7 +19,7 @@ The image below is a workbook created for Tracking the AMA extension across subs
 
 # 3.Metrics Search
 The below workbook is created as the user wants to just search for the Server(just copy paste and enter) to view the Metrics like CPU, Mem below
-### Instead of going through metrics Explorer and Selecting multiple Servers one by one, you can have the list from Excel / notepad
+Instead of going through metrics Explorer and Selecting multiple Servers one by one, you can have the list from Excel / notepad
 [Workbook link](https://github.com/praveenmenaka/Azure-Monitor-Workbooks/blob/main/Metrics%20Search)
 
 
